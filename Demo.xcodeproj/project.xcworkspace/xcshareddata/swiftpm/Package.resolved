@@ -1,0 +1,15 @@
+{
+  "originHash" : "8e102be1e230965b8d55faa01458180d237f55e6135d71f09dfba98e74b34b64",
+  "pins" : [
+    {
+      "identity" : "speech-failover-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/rajatslakhina/speech-failover-kit.git",
+      "state" : {
+        "revision" : "f55aeb29a27c86cfa158e6eb767670d04fe4ab8b",
+        "version" : "1.1.9"
+      }
+    }
+  ],
+  "version" : 3
+}
